@@ -39,7 +39,7 @@ Page unique reprenant l'affiche `cover.png`, avec les photos qui défilent derri
 - Filets : haut y=122, milieu y=738, bas y=1473,3 (colonnes 92→410 et 458→1093)
 - `dates` / `title` : 236 · `year` / `pres` : 651,6
 - Logo : left 92, top 855, largeur 281,16 (bas ≈ 1347,3, calé sur la ligne de base de « Préventes »)
-- `info` : 847,3 (haut des chiffres aligné sur le haut du logo), 5 lignes : 3 jours / 35 musicien.nes / 6 concerts / 1 scène à 360° / La Petite Halle
+- `info` : 847,3 (haut des chiffres aligné sur le haut du logo), 5 lignes : 3 jours / 6 concerts / 35 musicien.nes / 1 scène à 360° / La Petite Halle
 - `doors` (adresse, 211 avenue Jean Jaurès) : 1223,6 · `presales` : 1285,9
 - Règles d'espacement : 42 px (bas des lettres → haut des lettres) entre `info` et l'adresse, et entre l'adresse et « Préventes » ; « Préventes » à la même distance des filets du bas (≈126) que le filet du haut du gros titre.
 - Historique : avec 4 lignes d'info (29/11), « Préventes » était calé sur le bas du logo (doors 1154,58, presales 1245,14, filets bas 1444,98, translate -3,49). Avec 5 lignes (01/12), le logo a été agrandi (257,87 → 281,16) pour rester calé sur le bas de « Préventes ».
