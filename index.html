@@ -52,6 +52,7 @@ main{ width:min(100%, calc(100vh * 4 / 3)); width:min(100%, calc(100svh * 4 / 3)
 .info { left:calc(458*var(--k)); top:calc(847.3*var(--k)); }
 .doors{ left:calc(458*var(--k)); top:calc(1223.6*var(--k)); }
 .presales{ left:calc(458*var(--k)); top:calc(1285.9*var(--k)); }
+.presales{ color:inherit; text-decoration:none; pointer-events:auto; cursor:pointer; }  /* lien billetterie (l'affiche ignore la souris, sauf ce lien) */
 /* « ° » dessiné en vectoriel : absent de la police d'essai */
 .deg{ display:inline-block; width:.34em; height:.72em; margin-left:.03em; overflow:visible; vertical-align:baseline; fill:none; stroke:currentColor; stroke-width:8.5; }
 .arrow{ display:inline-block; width:1.1em; height:.72em; margin-left:.2em; overflow:visible; vertical-align:baseline; fill:none; stroke:currentColor; stroke-width:9.19; stroke-linecap:butt; stroke-linejoin:miter; transform:translateX(var(--ax,0em)); will-change:transform; }
@@ -135,7 +136,7 @@ Festival</h1>
 1 scène à 360<svg class="deg" viewBox="0 0 34 72" role="img" aria-label="°"><circle cx="16" cy="16" r="11.75"/></svg>
 La Petite Halle</p>
   <p class="t sml doors">211 avenue Jean Jaurès</p>
-  <p class="t mid presales">Préventes<svg class="arrow" viewBox="0 0 110 72" aria-hidden="true"><path d="M0 36H100M66 4.6L100 36L66 67.4"/></svg></p>
+  <a class="t mid presales" href="https://shotgun.live/fr/festivals/contrebande-s-festival" target="_blank" rel="noopener">Préventes<svg class="arrow" viewBox="0 0 110 72" aria-hidden="true"><path d="M0 36H100M66 4.6L100 36L66 67.4"/></svg></a>
 </div>
 
 <script>

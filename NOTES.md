@@ -24,6 +24,7 @@ Page unique reprenant l'affiche `cover.png`, avec les photos qui défilent derri
 - **Affiche** : `.poster` en `position: fixed`, ratio 3:4, centrée, rouge `#FF0000` avec `mix-blend-mode: lighten`. Texte en vrai HTML, logo et filets en SVG.
 - **Unité** : `--k = 100cqw / 1170`. Toutes les valeurs sont en « px du visuel d'origine » (1170 de large), ex. `calc(92*var(--k))`.
 - **Recentrage** : `.poster > *` reçoit `translate: -7.5k -17.65k` pour centrer le contenu (marges égales haut/bas : 104,35).
+- **Lien « Préventes »** : `<a class="presales">` vers https://shotgun.live/fr/festivals/contrebande-s-festival (nouvel onglet), `pointer-events:auto` car `.poster` ignore la souris.
 - **Flèche « Préventes »** : SVG inline `.arrow`, trait ~6,8 px (= trait du logo agrandi). Elle glisse au scroll (script en bas de page : `Math.cos(scrollY / 80)`, amplitude `0.4em`). Désactivée si `prefers-reduced-motion`.
 
 ## Styles de texte
@@ -54,6 +55,5 @@ Page unique reprenant l'affiche `cover.png`, avec les photos qui défilent derri
 
 ## Idées / à faire
 
-- Rendre « Préventes → » cliquable (lien billetterie à fournir).
 - Version mobile à vérifier (l'affiche reste en 3:4 centrée).
 - Licence de la police Muoto.
